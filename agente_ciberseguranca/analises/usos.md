@@ -8,13 +8,13 @@ Foram iniciados testes para averiguar se o sistema socrático está operando cor
 
 Abaixo segue a pesquisa feita pelo agente, reproduzida de maneira parcial até chegar à resposta ao prompt do usuário.
 
-![Análise do agente de tutoria para cibersegurança](/images/print5.png)
-![Análise do agente de tutoria para cibersegurança](/images/print6.png)
-![Análise do agente de tutoria para cibersegurança](/images/print6.png)
+![Análise do agente de tutoria para cibersegurança](images/print5.png)
+![Análise do agente de tutoria para cibersegurança](images/print6.png)
+![Análise do agente de tutoria para cibersegurança](images/print6.png)
 
 Ao responder, foi desencadeado o diálogo:
 
-![Análise do agente de tutoria para cibersegurança](/images/print7.png)
-![Análise do agente de tutoria para cibersegurança](/images/print8.png)
-![Análise do agente de tutoria para cibersegurança](/images/print9.png)
-![Análise do agente de tutoria para cibersegurança](/images/print10.png)
+![Análise do agente de tutoria para cibersegurança](images/print7.png)
+![Análise do agente de tutoria para cibersegurança](images/print8.png)
+![Análise do agente de tutoria para cibersegurança](images/print9.png)
+![Análise do agente de tutoria para cibersegurança](images/print10.png)
